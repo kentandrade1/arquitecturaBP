@@ -1,0 +1,185 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="29.1.0" pages="3">
+  <diagram id="context" name="C4 - Contexto">
+    <mxGraphModel dx="1018" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cliente" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="Cliente / Usuario final" vertex="1">
+          <mxGeometry height="80" width="80" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="spa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SPA Web Banca BP" vertex="1">
+          <mxGeometry height="60" width="130" x="180" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="App Móvil Banca BP" vertex="1">
+          <mxGeometry height="60" width="130" x="180" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="BP Digital Banking System" vertex="1">
+          <mxGeometry height="80" width="200" x="380" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="core" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Core Bancario BP" vertex="1">
+          <mxGeometry height="60" width="150" x="650" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="comp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Sistema Complementario de Clientes" vertex="1">
+          <mxGeometry height="60" width="200" x="650" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="notif" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Proveedor de Notificaciones" vertex="1">
+          <mxGeometry height="60" width="190" x="650" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Identity Provider OAuth2/OIDC" vertex="1">
+          <mxGeometry height="60" width="210" x="380" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="cliente" style="endArrow=block;strokeColor=#000000;" target="spa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="cliente" style="endArrow=block;strokeColor=#000000;" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="spa" style="endArrow=block;strokeColor=#000000;" target="bp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="app" style="endArrow=block;strokeColor=#000000;" target="bp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="bp" style="endArrow=block;strokeColor=#000000;" target="core">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="bp" style="endArrow=block;strokeColor=#000000;" target="comp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="bp" style="endArrow=block;strokeColor=#000000;" target="notif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="spa" style="endArrow=block;dashed=1;strokeColor=#b85450;" target="idp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="app" style="endArrow=block;dashed=1;strokeColor=#b85450;" target="idp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="containers" name="C4 - Contenedores">
+    <mxGraphModel dx="1018" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="c0" />
+        <mxCell id="c1" parent="c0" />
+        <mxCell id="cspa" parent="c1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SPA Web (React/Angular)" vertex="1">
+          <mxGeometry height="60" width="160" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="capp" parent="c1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="App Móvil (Flutter)" vertex="1">
+          <mxGeometry height="60" width="160" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cgateway" parent="c1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" value="API Gateway" vertex="1">
+          <mxGeometry height="60" width="140" x="280" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cms" parent="c1" style="swimlane=1;childLayout=stackLayout;horizontal=1;rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="BP Digital Banking - Microservicios" vertex="1">
+          <mxGeometry height="260" width="260" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_cli" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Clientes" vertex="1">
+          <mxGeometry height="40" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_mov" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Movimientos" vertex="1">
+          <mxGeometry height="40" width="220" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_tra" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Transferencias" vertex="1">
+          <mxGeometry height="40" width="220" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_not" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Notificaciones" vertex="1">
+          <mxGeometry height="40" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_onb" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Onboarding" vertex="1">
+          <mxGeometry height="40" width="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cms_aud" parent="cms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MS Auditoría" vertex="1">
+          <mxGeometry height="40" width="220" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb_cli" parent="c1" style="shape= cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="BD Clientes Frecuentes" vertex="1">
+          <mxGeometry height="60" width="160" x="760" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cdb_aud" parent="c1" style="shape= cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="BD Auditoría" vertex="1">
+          <mxGeometry height="60" width="160" x="760" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ccache" parent="c1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Redis Cache" vertex="1">
+          <mxGeometry height="50" width="120" x="760" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ce1" edge="1" parent="c1" source="cspa" style="endArrow=block;strokeColor=#000000;" target="cgateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce2" edge="1" parent="c1" source="capp" style="endArrow=block;strokeColor=#000000;" target="cgateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce3" edge="1" parent="c1" source="cgateway" style="endArrow=block;strokeColor=#000000;" target="cms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce4" edge="1" parent="c1" source="cms_mov" style="endArrow=block;strokeColor=#9673a6;" target="ccache">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce5" edge="1" parent="c1" source="cms_cli" style="endArrow=block;strokeColor=#d6b656;" target="cdb_cli">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce6" edge="1" parent="c1" source="cms_aud" style="endArrow=block;strokeColor=#d6b656;" target="cdb_aud">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="components" name="C4 - Componentes (MS Movimientos y Transferencias)">
+    <mxGraphModel dx="1018" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="k0" />
+        <mxCell id="k1" parent="k0" />
+        <mxCell id="box_mov" parent="k1" style="swimlane=1;horizontal=1;rounded=1;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="Microservicio de Movimientos" vertex="1">
+          <mxGeometry height="230" width="360" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_ctrl" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MovementController" vertex="1">
+          <mxGeometry height="40" width="160" x="20" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_auth" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="AuthTokenValidator" vertex="1">
+          <mxGeometry height="40" width="140" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_service" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MovementService" vertex="1">
+          <mxGeometry height="40" width="320" x="20" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_repo" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="MovementRepository" vertex="1">
+          <mxGeometry height="40" width="140" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_cache" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="CacheManager (Redis)" vertex="1">
+          <mxGeometry height="40" width="140" x="200" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_core" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="CoreBankClient (Movimientos)" vertex="1">
+          <mxGeometry height="40" width="200" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="mov_audit" parent="box_mov" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;" value="AuditEventEmitter" vertex="1">
+          <mxGeometry height="40" width="130" x="230" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="box_tr" parent="k1" style="swimlane=1;horizontal=1;rounded=1;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Microservicio de Transferencias" vertex="1">
+          <mxGeometry height="260" width="420" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_ctrl" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="TransferController" vertex="1">
+          <mxGeometry height="40" width="160" x="20" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_auth" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="AuthTokenValidator" vertex="1">
+          <mxGeometry height="40" width="150" x="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_service" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="TransferService" vertex="1">
+          <mxGeometry height="40" width="350" x="20" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_valid" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="TransferValidator" vertex="1">
+          <mxGeometry height="40" width="150" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_limit" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="LimitChecker" vertex="1">
+          <mxGeometry height="40" width="130" x="200" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_core" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="CoreBankTransferClient" vertex="1">
+          <mxGeometry height="40" width="190" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_not" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="NotificationClient" vertex="1">
+          <mxGeometry height="40" width="160" x="230" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_audit" parent="box_tr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;" value="AuditEventEmitter" vertex="1">
+          <mxGeometry height="35" width="160" x="20" y="245" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
